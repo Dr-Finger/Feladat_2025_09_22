@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import './css/stilus.css';
+import Hello from './components/Hello.jsx';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-    <p>Egy szöveg</p>
+    <p>Második React app</p>
+    <Hello/>
     </>
   )
 }
